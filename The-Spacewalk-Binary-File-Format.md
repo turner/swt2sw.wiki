@@ -10,7 +10,7 @@ The Spacewalk binary file format is based on HDF5 (The Hierarchical Data Format)
 
 What follows is a detailed description of the organization of the file format. The .swb format supports genomic spatial data types
 
-<div style="display: flex; justify-content: space-around; align-items: center;">
+<div style="display: flex; flex-direction: row; justify-content: space-around; align-items: center;">
     <figure>
         <a href="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-ball-stick.png" target="_blank">
             <img src="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-ball-stick-thumbnail.jpg" alt="First Image Description" style="width:512px;">
