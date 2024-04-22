@@ -12,22 +12,8 @@ What follows is a detailed description of the file format. The .swb format suppo
 
 #### Single Centroid Spatial Data
 
-<div>
-    <figure>
-        <a href="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-ball-stick.png" target="_blank">
-            <img src="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-ball-stick-thumbnail.jpg" alt="Single Centroid Spatial Data Type" style="width:512px;">
-        </a>
-        <figcaption style="text-align: center;">Figure 1: Single Centroid Spatial Data Type (click image to enlarge)</figcaption>
-    </figure>
-</div>
+[![Single Centroid Spatial Data Type](img/hdf5-structure-ball-stick-thumbnail.jpg)](img/hdf5-structure-ball-stick.png)
 
 #### Multi-Point Spatial Data
 
-<div>
-    <figure>
-        <a href="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-pointcloud.png" target="_blank">
-            <img src="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-pointcloud-thumbnail.jpg" alt="Multi-Point Spatial Data Type" style="width:512px;">
-        </a>
-        <figcaption style="text-align: center;">Figure 2: Multi-Point Spatial Data Type  (click image to enlarge)</figcaption>
-    </figure>
-</div>
+[![Multi-Point Spatial Data Type](img/hdf5-structure-pointcloud-thumbnail.jpg)](img/hdf5-structure-pointcloud.png)
