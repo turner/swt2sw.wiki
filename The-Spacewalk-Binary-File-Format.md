@@ -12,30 +12,15 @@ What follows is a detailed description of the organization of the file format. T
 
 <div style="display: flex; justify-content: space-around; align-items: center;">
     <figure>
-        <a href="img/hdf5-structure-ball-stick.png" target="_blank">
-            <img src="img/hdf5-structure-ball-stick-thumbnail.jpg" alt="First Image Description" style="width:512px;">
+        <a href="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-ball-stick.png" target="_blank">
+            <img src="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-ball-stick-thumbnail.jpg" alt="First Image Description" style="width:512px;">
         </a>
         <figcaption style="text-align: center;">Figure 1: First Image Caption</figcaption>
     </figure>
     <figure>
-        <a href="img/hdf5-structure-pointcloud.png" target="_blank">
-            <img src="img/hdf5-structure-pointcloud-thumbnail.jpg" alt="Second Image Description" style="width:512px;">
+        <a href="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-pointcloud.png" target="_blank">
+            <img src="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-pointcloud-thumbnail.jpg" alt="Second Image Description" style="width:512px;">
         </a>
         <figcaption style="text-align: center;">Figure 2: Second Image Caption</figcaption>
     </figure>
 </div>
-
-
-[![Hierarchical Structure of Spacewalk File](img/hdf5-structure-ball-stick-thumbnail.jpg)](img/hdf5-structure-ball-stick.png)
-
-### Single Centroid Spatial Data
-<figure>
-    <img src="img/hdf5-structure-ball-stick.png" style="width:100%; max-width:1024px;"/>
-    <figcaption>Figure 1: Hierarchical Structure of a single centroid Spacewalk .swb file</figcaption>
-</figure>
-
-### Multi-Point Spatial Data
-<figure>
-    <img src="img/hdf5-structure-pointcloud.png" style="width:100%; max-width:1024px;"/>
-    <figcaption>Figure 2: Hierarchical Structure of a multi-point Spacewalk .swb file</figcaption>
-</figure>
