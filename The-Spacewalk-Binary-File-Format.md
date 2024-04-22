@@ -8,19 +8,16 @@ The Spacewalk binary file format is based on HDF5 (The Hierarchical Data Format)
 - **Datasets**: The M by N array that stores a particular chunk data in the file. Dimensions of the array are chosen based on the type of data stored.
 - **Attributes**: A property of groups and datasets that enables optional storage of associated metadata as key/value pairs.
 
-What follows is a detailed description of the organization of the file format. The .swb format supports genomic spatial data types
-
-<div style="display: flex; flex-direction: row; justify-content: space-around; align-items: center;">
+What follows is a detailed description of the organization of the file format. The .swb format supports two spatial data types:
     <figure>
         <a href="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-ball-stick.png" target="_blank">
-            <img src="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-ball-stick-thumbnail.jpg" alt="First Image Description" style="width:512px;">
+            <img src="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-ball-stick-thumbnail.jpg" alt="Single Centroid Spatial Data Type" style="width:512px;">
         </a>
-        <figcaption style="text-align: center;">Figure 1: First Image Caption</figcaption>
+        <figcaption style="text-align: center;">Figure 1: Single Centroid Spatial Data Type</figcaption>
     </figure>
     <figure>
         <a href="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-pointcloud.png" target="_blank">
-            <img src="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-pointcloud-thumbnail.jpg" alt="Second Image Description" style="width:512px;">
+            <img src="https://github.com/turner/sw2swb/blob/de1875a448fd0fe9b9fba30df068a8f7f0f59929/img_wiki/hdf5-structure-pointcloud-thumbnail.jpg" alt="Multi-Point Spatial Data Type" style="width:512px;">
         </a>
-        <figcaption style="text-align: center;">Figure 2: Second Image Caption</figcaption>
+        <figcaption style="text-align: center;">Figure 2: Multi-Point Spatial Data Type</figcaption>
     </figure>
-</div>
