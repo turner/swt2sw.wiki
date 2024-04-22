@@ -12,8 +12,12 @@ What follows is a detailed description of the file format. The .swb format suppo
 
 #### Single Centroid Spatial Data
 
+*(click image to enlarge)*
+
 [![Single Centroid Spatial Data Type](img/hdf5-structure-ball-stick-thumbnail.jpg)](img/hdf5-structure-ball-stick.png)
 
 #### Multi-Point Spatial Data
+
+*(click image to enlarge)*
 
 [![Multi-Point Spatial Data Type](img/hdf5-structure-pointcloud-thumbnail.jpg)](img/hdf5-structure-pointcloud.png)
