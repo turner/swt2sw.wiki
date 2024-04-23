@@ -21,22 +21,33 @@ to store required metadata:
 - Genome: A valid genome ide
 - Point_type: This will be described later in this document
 
-A file contains one or more ensemble groups, shown in figure 1 by the ![All Groups](img/ensemble-groups.jpg). The naming
-conventions for ensemble groups is: string followed by an underscore (_) followed by a digit. Digits must be in consecutive order. 
+A file contains one or more ensemble groups: ![Ensemble Groups](img/ensemble-groups.jpg). The naming
+conventions for ensemble groups is: string followed by an underscore ( _ ) followed by a digit. Digits must be in consecutive order. 
 An ensemble group's attribute property is used to store a name associated with the ensemble (e.g., IMR90).
 
-An ensemble group contains two groups:
-- genomic position ![Genomic Position](img/genomic-position.jpg)
-- spatial position ![Spatial Position](img/spatial-position.jpg)
+An ensemble group contains two child groups:  
 
-#### Single Centroid Spatial Data
+#### Genomic Position  
+The genomic position group ![Genomic Position](img/genomic-position.jpg) contains a single dataset named 'regions'. The 'regions' dataset is an M by N array of strings. Each row of the array is a genomic extent stored as: chromosome-name,
+extent-start, extent-end. Here is an example 'regions' dataset showing a subset of its genomic extents:
+
+![Regions Dataset](img/regions.jpg)
+
+Depending on the type of experiment the data is derived from, each genomic extent will have either a single spatial position (xyz)
+associated with it or a cluster of xyz locations associated with it. This will be explained in more detail in the next section.
+
+#### Spatial Position 
+The spatial position group ![Spatial Position](img/spatial-position.jpg) contains xyz datasets that correspond to each genomic
+extent in the 'regions' dataset. There are two types of xyz datasets: single-centroid and multi-point.
+
+#### Single Centroid
 
 *(click image to enlarge)*
 
 [![Single Centroid Spatial Data Type](img/hdf5-structure-ball-stick-thumbnail.jpg)](img/hdf5-structure-ball-stick.png)
 figure 2
 
-#### Multi-Point Spatial Data
+#### Multi-Point
 
 *(click image to enlarge)*
 
