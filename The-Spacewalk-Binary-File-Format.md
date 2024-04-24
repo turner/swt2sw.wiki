@@ -10,8 +10,12 @@ The Spacewalk binary file format is based on HDF5 (The Hierarchical Data Format)
 
 What follows is a detailed description of the file format. Figure 1 shows the main groups that make up the file format.
 
-![All Groups](img/groups.jpg)
+![All Groups](img/groups.jpg)  
+<p style="text-align: center;">
 figure 1
+</p>
+
+
 
 The header group ![Header Group](img/header.png "Header Group") does not contain anything. It's attribute property is used
 to store required metadata:
@@ -42,21 +46,28 @@ extent in the 'regions' dataset. There are two types of xyz datasets: single-cen
 
 #### Single Centroid
 
-*(click diagram to enlarge)*
-
 A single-centroid data set associates one-to-one correspondence between a genomic extent and a xyz location. 
 In figure 2 below, the file format diagram at left shows a collection of datasets contained within the spatial-position 
 group. The naming convention for these xyz dataset is the letter **t** followed by an underscore ( _ ) followed by digits in 
 sequential order. At right is a typical Spacewalk rendering style for this data type.
 
-[![Single Centroid Spatial Data Type](img/hdf5-structure-ball-stick-thumbnail.jpg)](img/hdf5-structure-ball-stick.png)
+The Header attribute **point_type** is set to **single_point**
 
+*(click diagram to enlarge)*
+
+<table>
+  <tr>
+    <td><a href="img/hdf5-structure-ball-stick.png" target="_blank"><img src="img/hdf5-structure-ball-stick-thumbnail.jpg" alt="Single Centroid Spatial Data Type" style="width:auto;"/></a></td>
+    <td><a href="https://tinyurl.com/26nef3oj" target="_blank"><img src="img/ball-stick-rendering-thumbnail.jpg" alt="Ball & Stick Rendering" style="width:auto;"/></a></td>
+  </tr>
+</table>
+
+<p style="text-align: center;">
 figure 2
+</p>
 
 
 #### Multi-Point
-
-*(click image to enlarge)*
 
 A multi-point data set associates a single genomic extent with a cluster of xyz locations rather than a single xyz location.
 In figure 3 below, the file format diagram at left shows a spatial-position group there is a collection of trace groups.
@@ -73,6 +84,11 @@ with the genomic extent at **row 3** of the regions dataset.
 At right is a rendering of a multi-point dataset commonly called a pointcloud. Each xyz cluster is colored 
 according to the genomic extent it is associated with.
 
-[![Multi-Point Spatial Data Type](img/hdf5-structure-pointcloud-thumbnail.jpg)](img/hdf5-structure-pointcloud.png)
+The Header attribute **point_type** is set to **multi_point**
 
+*(click image to enlarge)*
+
+[![Multi-Point Spatial Data Type](img/hdf5-structure-pointcloud-thumbnail.jpg)](img/hdf5-structure-pointcloud.png)
+<p style="text-align: center;">
 figure 3
+</p>
