@@ -38,14 +38,22 @@ associated with it or a cluster of xyz locations associated with it. This will b
 
 #### Spatial Position 
 The spatial position group ![Spatial Position](img/spatial-position.jpg) contains xyz datasets that correspond to each genomic
-extent in the 'regions' dataset. There are two types of xyz datasets: single-centroid and multi-point.
+extent in the 'regions' dataset. There are two types of xyz datasets: single-centroid and multi-point, described below.
 
 #### Single Centroid
 
-*(click image to enlarge)*
+*(click diagram to enlarge)*
 
-[![Single Centroid Spatial Data Type](img/hdf5-structure-ball-stick-thumbnail.jpg)](img/hdf5-structure-ball-stick.png)
+A single centroid data set associates one-to-one correspondance between a genomic extent and an xyz location. 
+In figure 2 below, the file format diagram at left shows a collection of datasets contained within the spatial-position 
+group. The naming convention for these xyz dataset is a string followed by an underscore ( _ ) followed by digits in 
+sequential order. At right is a typical Spacewalk rendering style for this data type.
+<div style="display: flex; align-items: center;">
+  <img src="img/hdf5-structure-ball-stick-thumbnail.jpg" alt="Single Centroid Spatial Data Type" style="width: 512px; height: auto; margin-right: 20px;">
+  <img src="img/spacewalk-ball-stick-rendering.jpg" alt="Ball & Stick Rendering" style="width: 384px; height: auto;">
+</div>
 figure 2
+
 
 #### Multi-Point
 
