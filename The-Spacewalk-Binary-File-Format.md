@@ -44,7 +44,7 @@ extent in the 'regions' dataset. There are two types of xyz datasets: single-cen
 
 *(click diagram to enlarge)*
 
-A single centroid data set associates one-to-one correspondence between a genomic extent and a xyz location. 
+A single-centroid data set associates one-to-one correspondence between a genomic extent and a xyz location. 
 In figure 2 below, the file format diagram at left shows a collection of datasets contained within the spatial-position 
 group. The naming convention for these xyz dataset is a string followed by an underscore ( _ ) followed by digits in 
 sequential order. At right is a typical Spacewalk rendering style for this data type.
@@ -57,6 +57,12 @@ figure 2
 #### Multi-Point
 
 *(click image to enlarge)*
+
+A multi-point data set associates a single genomic extent with a cluster of xyz locations rather than a single xyz location.
+In figure 3 below, the file format diagram at left shows a spatial-position group there is a collection of trace groups. 
+Each trace group contains a collection of datasets. Each dataset is a cluster of xyz locations associated with a single 
+genomic extent. At right is a rendering of a multi-point dataset commonly called a pointcloud. Each xyz clusters is colored 
+according to the genomic extent it is associated with.
 
 [![Multi-Point Spatial Data Type](img/hdf5-structure-pointcloud-thumbnail.jpg)](img/hdf5-structure-pointcloud.png)
 
