@@ -32,8 +32,9 @@ An ensemble group's attribute property is used to store a name associated with t
 An ensemble group contains two child groups:  
 
 #### Genomic Position  
-The genomic position group ![Genomic Position](img/genomic-position.jpg) contains a single dataset named 'regions'. The 'regions' dataset is an M by N array of strings. Each row of the array is a genomic extent stored as: chromosome-name,
-extent-start, extent-end. Here is an example 'regions' dataset showing a subset of its genomic extents:
+The genomic position group ![Genomic Position](img/genomic-position.jpg) contains a single dataset named 'regions'. 
+The 'regions' dataset is an M by N array of strings. Each row of the array is a **genomic extent** stored as: **chromosome-name,
+extent-start, extent-end**. Here is an example 'regions' dataset showing a subset of its rows of genomic extents:
 
 ![Regions Dataset](img/regions.jpg)
 
