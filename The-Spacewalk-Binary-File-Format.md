@@ -49,11 +49,11 @@ extent in the 'regions' dataset. There are two types of xyz datasets: single-cen
 A single-centroid data set associates one-to-one correspondence between a genomic extent and a xyz location. 
 In figure 2 below, the file format diagram at left shows a collection of datasets contained within the spatial-position 
 group. The naming convention for these xyz dataset is the letter **t** followed by an underscore ( _ ) followed by digits in 
-sequential order. At right is a typical Spacewalk rendering style for this data type.
+sequential order. The Header attribute **point_type** is set to **single_point**
 
-The Header attribute **point_type** is set to **single_point**
+At right is a typical Spacewalk rendering style for this data type.
 
-*(click diagram to enlarge)*
+_Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive sesion with the app._
 
 <table>
   <tr>
@@ -81,14 +81,20 @@ row of the regions dataset. For example, in figure 3 trace group **t_1** contain
 with the genomic extent at **row 0** of the regions dataset. It also contains xyz dataset **r_3** associated
 with the genomic extent at **row 3** of the regions dataset.
 
+The Header attribute **point_type** is set to **multi_point**
+
 At right is a rendering of a multi-point dataset commonly called a pointcloud. Each xyz cluster is colored 
 according to the genomic extent it is associated with.
 
-The Header attribute **point_type** is set to **multi_point**
+_Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive sesion with the app._
 
-*(click image to enlarge)*
+<table>
+  <tr>
+    <td><a href="img/hdf5-structure-pointcloud.png" target="_blank"><img src="img/hdf5-structure-pointcloud-thumbnail.jpg" alt="Single Centroid Spatial Data Type" style="width:auto;"/></a></td>
+    <td><a href="https://tinyurl.com/29nce5ds" target="_blank"><img src="img/pointcloud-rendering-thumbnail.jpg" alt="Ball & Stick Rendering" style="width:auto;"/></a></td>
+  </tr>
+</table>
 
-[![Multi-Point Spatial Data Type](img/hdf5-structure-pointcloud-thumbnail.jpg)](img/hdf5-structure-pointcloud.png)
 <p style="text-align: center;">
 figure 3
 </p>
