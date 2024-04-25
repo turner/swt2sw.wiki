@@ -50,10 +50,20 @@ genomic extents in the 'regions' dataset. There are two types of xyz datasets: s
 #### Single Point
 
 A single-point xyz data set associates a one-to-one correspondence between a genomic extent and a xyz location. 
-Figure 2 shows a file format diagram on the left. A collection of single-point xyz datasets are contained within the spatial-position 
-group. The naming convention for these xyz dataset is the letter **t** followed by an underscore ( _ ) followed by a digit.
-Digits must be in sequential order. The Header group attribute **point_type** is set to **single_point**. In Figure 2 at 
-the right is a screenshot of a Spacewalk rendering style appropropriate for the single-point xyz data.
+Figure 3 shows a file format diagram on the left. A collection of single-point xyz datasets are contained within the spatial-position 
+group. For a given dataset, each row of xyz values corresponds to a row of the same index in the **regions** dataset. 
+
+Figure 2 illustrations the association between row 1 of the regions table and row 1 of each single-point xyz dataset:
+
+![Genomic Extent - XYZ Association - Single Point ](img/region-xyz-single-point.jpg)
+
+<p style="text-align: center;">
+figure 2
+</p>
+
+The naming convention for these xyz dataset is the letter **t** followed by an underscore ( _ ) followed by a digit.
+Digits must be in sequential order. The Header group attribute **point_type** is set to **single_point**. In Figure 3 at 
+the right is a screenshot of a Spacewalk rendering style appropriate for the single-point xyz data.
 
 _Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive sesion with the app._
 
@@ -65,7 +75,7 @@ _Click the file format diagram for a larger view. Click the Spacewalk rendering 
 </table>
 
 <p style="text-align: center;">
-figure 2
+figure 3
 </p>
 
 
