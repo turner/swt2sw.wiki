@@ -63,7 +63,7 @@ figure 2
 
 The naming convention for these xyz dataset is the letter **t** followed by an underscore ( _ ) followed by a digit.
 Digits must be in sequential order. The Header group attribute **point_type** is set to **single_point**. In Figure 3 at 
-the right is a screenshot of a Spacewalk rendering style appropriate for the single-point xyz data.
+the right is a screenshot of a single-point xyz dataset rendered in Spacewalk as a ball & stick model.
 
 _Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive sesion with the app._
 
@@ -82,9 +82,20 @@ figure 3
 #### Multi-Point
 
 A multi-point data set associates a single genomic extent with a cluster of xyz locations rather than a single xyz location.
-In figure 3 below, the file format diagram at left shows a spatial-position group there is a collection of trace groups.
-Each trace group contains a collection of datasets. Each dataset is a cluster of xyz locations associated with a single 
-genomic extent. The naming convention for trace groups and the xyz datasets contained within each trace group is as follows:
+In figure 5 below, the file format diagram at left shows a spatial-position group there is a collection of trace groups.
+Each trace group contains a collection of xyz datasets. Each xyz dataset is a cluster of xyz locations associated with a single 
+genomic extent. 
+
+Figure 4 illustrations the association between row 3 of the regions table and the xyz dataset named **r_3** containing 
+a cluster of associated xyz locations The xyz dataset of one of a collection of xyz datasets with the trace group **t_1**:
+
+![Genomic Extent - XYZ Association - Multi Point ](img/region-xyz-multi-point.jpg)
+
+<p style="text-align: center;">
+figure 4
+</p>
+
+The naming convention for trace groups and the xyz datasets contained within each trace group is as follows:
 
 - trace group: the letter **t** followed by an underscore ( _ ) followed by a digit. Trace group numbering is sequential
 
@@ -95,8 +106,8 @@ with the genomic extent at **row 3** of the regions dataset.
 
 The Header attribute **point_type** is set to **multi_point**
 
-At right is a rendering of a multi-point dataset commonly called a pointcloud. Each xyz cluster is colored 
-according to the genomic extent it is associated with.
+Figure 5 at right shows a screenshot of a multi-point dataset rendered in Spacewalk as a pointcloud. Each xyz cluster is 
+colored according to the genomic extent it is associated with.
 
 _Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive sesion with the app._
 
@@ -108,5 +119,5 @@ _Click the file format diagram for a larger view. Click the Spacewalk rendering 
 </table>
 
 <p style="text-align: center;">
-figure 3
+figure 5
 </p>
