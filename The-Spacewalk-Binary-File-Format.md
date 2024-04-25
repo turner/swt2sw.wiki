@@ -21,38 +21,39 @@ The header group ![Header Group](img/header.png "Header Group") does not contain
 to store required metadata:
 - Author
 - Date of creation
-- Format: This will always be the three letters swb
-- Genome: A valid genome ide
-- Point_type: This will be described later in this document
+- Format: This will always be the three letters **swb**
+- Genome: A valid **genome** id
+- Point_type: Either **single_point** or **multi_point**. Described later in this document
 
-A file contains one or more ensemble groups: ![Ensemble Groups](img/ensemble-groups.jpg). The naming
-conventions for ensemble groups is: string followed by an underscore ( _ ) followed by a digit. Digits must be in consecutive order. 
-An ensemble group's attribute property is used to store a name associated with the ensemble (e.g., IMR90).
+A file contains one or more ensemble groups: ![Ensemble Groups](img/ensemble-groups.jpg). An ensemble group is a collection
+of ensembles. A single ensemble is a collection of traces that are rendered and interacted with in Spacewalk. The naming
+conventions for ensemble groups is a string followed by an underscore ( _ ) followed by a digit. Digits must be in sequential
+order. An ensemble group's attribute property is used to store a name associated with the ensemble (e.g., IMR90).
 
-An ensemble group contains two child groups:  
+The ensemble group is parent to two child groups:  
 
 #### Genomic Position  
-The genomic position group ![Genomic Position](img/genomic-position.jpg) contains a single dataset named 'regions'. 
-The 'regions' dataset is an M by N array of strings. Each row of the array is a **genomic extent** stored as: **chromosome-name,
-extent-start, extent-end**. Here is an example 'regions' dataset showing a subset of its rows of genomic extents:
+The genomic position group ![Genomic Position](img/genomic-position.jpg) contains a dataset named 'regions'. 
+The 'regions' dataset is a two-dimensional array of **genomic extent**s. Each **genomic extent** is a list of three items:
+**chromosome-name, extent-start, extent-end**. Here is an example 'regions' dataset:
 
 ![Regions Dataset](img/regions.jpg)
 
-Depending on the type of experiment the data is derived from, each genomic extent will have either a single spatial position (xyz)
-associated with it or a cluster of xyz locations associated with it. This will be explained in more detail in the next section.
+Depending on the type of experiment a .swb file is derived from, each genomic extent in a regions dataset will have either 
+a single xyz location associated with it or a cluster of xyz locations associated with it. The next section will describe
+these two xyz data types.
 
 #### Spatial Position 
-The spatial position group ![Spatial Position](img/spatial-position.jpg) contains xyz datasets that correspond to each genomic
-extent in the 'regions' dataset. There are two types of xyz datasets: single-centroid and multi-point, described below.
+The spatial position group ![Spatial Position](img/spatial-position.jpg) contains xyz datasets associated with the 
+genomic extents in the 'regions' dataset. There are two types of xyz datasets: single-point and multi-point, described below.
 
-#### Single Centroid
+#### Single Point
 
-A single-centroid data set associates one-to-one correspondence between a genomic extent and a xyz location. 
-In figure 2 below, the file format diagram at left shows a collection of datasets contained within the spatial-position 
-group. The naming convention for these xyz dataset is the letter **t** followed by an underscore ( _ ) followed by digits in 
-sequential order. The Header attribute **point_type** is set to **single_point**
-
-At right is a typical Spacewalk rendering style for this data type.
+A single-point xyz data set associates a one-to-one correspondence between a genomic extent and a xyz location. 
+Figure 2 shows a file format diagram on the left. A collection of single-point xyz datasets are contained within the spatial-position 
+group. The naming convention for these xyz dataset is the letter **t** followed by an underscore ( _ ) followed by a digit.
+Digits must be in sequential order. The Header group attribute **point_type** is set to **single_point**. In Figure 2 at 
+the right is a screenshot of a Spacewalk rendering style appropropriate for the single-point xyz data.
 
 _Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive sesion with the app._
 
