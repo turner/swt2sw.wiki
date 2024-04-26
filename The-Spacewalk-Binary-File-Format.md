@@ -32,9 +32,9 @@ The format allows other key/value pairs to be present in the header, but the Spa
 
 2) Each **ensemble group** contains the data for a single experiment or ensemble. The groups must have unique names, but they can be any string except "header". In the schematic above, they are named `e_0`, `e_1`, etc. Each group has an optional attribute:
 
-| Key  | Value                           |
-|------|---------------------------------|
-| name | The name can be any string. The Spacewalk application uses <br/>this name to list the available ensembles if there is more than one.                          |
+| Key  | Value                                                                                                                                                                                                          |
+|------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| name | The name can be any string. If no name is provided <br/>the ensemble group name will be used instead. <br/>The Spacewalk application uses this name to list <br/>the available ensembles if there is more than one. |
 
 The ensemble group is parent to two child groups named `genomic_position` and `spatial_position`.  
 
@@ -61,12 +61,11 @@ The datasets are named **t** followed by an underscore (**_**) followed by an in
 number. The first trace dataset is named `t_0` and subsequent traces are `t_1`, `t_2`, etc. Each dataset establishes 
 a one-to-one correspondence between one genomic region and one XYZ point. The number of points must be the same as the number of regions.
 
-The following schematic illustrates the association between the second row of the `regions` dataset and the second row of each single-point XYZ trace dataset:
-
-![Genomic Extent - XYZ Association - Single Point ](img/region-xyz-single-point.jpg)
-
 The following figure shows an example file format diagram on the left and a screenshot of a Spacewalk ball-and-stick rendering of a 
 **SINGLE_POINT** file on the right. Each ball represents the point for a region; the balls are connected by sticks to indicate the order of the regions.
+
+_Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session 
+with the app._
 
 <table>
   <tr>
@@ -75,9 +74,9 @@ The following figure shows an example file format diagram on the left and a scre
   </tr>
 </table>
 
-_Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session 
-with the app._
+The following schematic illustrates the association between the row 1 of the `regions` dataset and row 1 of each single-point XYZ trace dataset:
 
+![Genomic Extent - XYZ Association - Single Point ](img/region-xyz-single-point.jpg)
 
 #### Multi Point
 
@@ -89,12 +88,10 @@ region in the `regions` dataset. The dataset name associates the cluster with th
 The dataset `r_0` contains the cluster of points for the region in the row 0 of the regions dataset, `r_1` contains 
 the cluster of points for the region in the row 1, etc. Note that it is not required to specify a point cluster dataset for every region in the `regions` dataset.
 
-The following schematic illustrates the association between row 3 of the `regions` dataset and the XYZ dataset of points named `r_3` in the trace group `t_1`. Note that in this example, trace 1 does not have any points that correspond to region 2.
-
-![Genomic Extent - XYZ Association - Multi Point ](img/region-xyz-multi-point.jpg)
-
 The following figure shows an example file format diagram on the left and a screenshot of a Spacewalk point-cloud rendering of a 
 multi point file on the right. Each colored cluster of XYZ points corresponds to a different genomic region.
+
+_Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session with the app._
 
 <table>
   <tr>
@@ -103,5 +100,6 @@ multi point file on the right. Each colored cluster of XYZ points corresponds to
   </tr>
 </table>
 
-_Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session with the app._
+The following schematic illustrates the association between row 3 of the `regions` dataset and the XYZ dataset of points named `r_3` in the trace group `t_1`. Note that in this example, trace 1 does not have any points that correspond to region 2.
 
+![Genomic Extent - XYZ Association - Multi Point ](img/region-xyz-multi-point.jpg)
