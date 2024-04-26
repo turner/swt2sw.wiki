@@ -66,7 +66,7 @@ The following schematic illustrates the association between the second row of th
 
 ![Genomic Extent - XYZ Association - Single Point ](img/region-xyz-single-point.jpg)
 
-Figure 1 shows an example file format diagram on the left and a screenshot of a Spacewalk ball-and-stick rendering of a 
+The following shows an example file format diagram on the left and a screenshot of a Spacewalk ball-and-stick rendering of a 
 **SINGLE_POINT** file on the right.
 
 <table>
@@ -76,10 +76,9 @@ Figure 1 shows an example file format diagram on the left and a screenshot of a 
   </tr>
 </table>
 
-<p style="text-align: left;">
-Figure 1. _Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session 
+_Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session 
 with the app._
-</p>
+
 
 #### Multi-Point
 
@@ -95,7 +94,7 @@ The following schematic illustrates the association between row 3 of the `region
 
 ![Genomic Extent - XYZ Association - Multi Point ](img/region-xyz-multi-point.jpg)
 
-Figure 2 shows an example file format diagram on the left and a screenshot of a Spacewalk point-cloud rendering of a 
+The following figure shows an example file format diagram on the left and a screenshot of a Spacewalk point-cloud rendering of a 
 multi point file on the right. Each cluster of color XYZ points corresponds to a different genomic region.
 
 <table>
@@ -105,7 +104,5 @@ multi point file on the right. Each cluster of color XYZ points corresponds to a
   </tr>
 </table>
 
-<p style="text-align: left;">
-Figure 2. _Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session with the app._
+_Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session with the app._
 
-</p>
