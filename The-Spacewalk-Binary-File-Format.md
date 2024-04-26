@@ -13,12 +13,9 @@ The Spacewalk binary file format is based on the Hierarchical Data Format [HDF5]
 Note that since the .swb format is a valid HDF5 file, the contents of a file can be examined by any general HDF5 viewer, 
 such as [myHDF5](https://myhdf5.hdfgroup.org/).
 
-Figure 1 shows the groups that make up the .swb file format.
+The following schematic shows the groups that make up the .swb file format.
 
 ![All Groups](img/groups.jpg)  
-<p style="text-align: center;">
-Figure 1
-</p>
 
 At the top level of the hierarchy are (1) a header group that contains global metadata for the file, 
 and (2) one or more groups that contain the data for one or more ensembles or experiments.
@@ -34,7 +31,7 @@ metadata
 The format allows other key/value pairs to be present in the header, but the Spacewalk application will ignore them.  
 
 2) Each **ensemble group** contains the data for a single experiment or ensemble. The group names can be any string but must 
-not be named `header`. In Figure 1, they are named `e_0`, `e_1`, etc. Each group has an optional attribute:
+not be named `header`. In the schematic above, they are named `e_0`, `e_1`, etc. Each group has an optional attribute:
 
 | Key  | Value                           |
 |------|---------------------------------|
@@ -65,19 +62,12 @@ The datasets are named **t** followed by an underscore (**_**) followed by an in
 number. The first trace dataset is named `t_0` and subsequent traces are `t_1`, `t_2`, etc. Each dataset establishes 
 a one-to-one correspondence between one genomic region and one XYZ point. The number of points must be the same as the number of regions.
 
-Figure 2 illustrations the association between the second row of the `regions` dataset and the second row of each single-point XYZ trace dataset:
+The following schematic illustrates the association between the second row of the `regions` dataset and the second row of each single-point XYZ trace dataset:
 
 ![Genomic Extent - XYZ Association - Single Point ](img/region-xyz-single-point.jpg)
 
-<p style="text-align: center;">
-Figure 2
-</p>
-
-Figure 3 shows an example file format diagram on the left and a screenshot of a Spacewalk ball-and-stick rendering of a 
+Figure 1 shows an example file format diagram on the left and a screenshot of a Spacewalk ball-and-stick rendering of a 
 **SINGLE_POINT** file on the right.
-
-_Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session 
-with the app._
 
 <table>
   <tr>
@@ -86,8 +76,9 @@ with the app._
   </tr>
 </table>
 
-<p style="text-align: center;">
-Figure 3
+<p style="text-align: left;">
+Figure 1. _Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session 
+with the app._
 </p>
 
 #### Multi-Point
@@ -100,18 +91,12 @@ region in the `regions` dataset. The dataset name associates the cluster with th
 The dataset `r_0` contains the cluster of points for the region in the row 0 of the regions dataset, `r_1` contains 
 the cluster of points for the region in the row 1, etc. Note that it is not required to specify a point cluster dataset for every region in the `regions` dataset.
 
-Figure 4 illustrates the association between row 3 of the `regions` dataset and the XYZ dataset of points named `r_3` in the trace group `t_1`. Note that in this example, trace 1 does not have any points that correspond to region 2.
+The following schematic illustrates the association between row 3 of the `regions` dataset and the XYZ dataset of points named `r_3` in the trace group `t_1`. Note that in this example, trace 1 does not have any points that correspond to region 2.
 
 ![Genomic Extent - XYZ Association - Multi Point ](img/region-xyz-multi-point.jpg)
 
-<p style="text-align: center;">
-Figure 4
-</p>
-
-Figure 5 shows an example file format diagram on the left and a screenshot of a Spacewalk point-cloud rendering of a 
+Figure 2 shows an example file format diagram on the left and a screenshot of a Spacewalk point-cloud rendering of a 
 multi point file on the right. Each cluster of color XYZ points corresponds to a different genomic region.
-
-_Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session with the app._
 
 <table>
   <tr>
@@ -120,6 +105,7 @@ _Click the file format diagram for a larger view. Click the Spacewalk rendering 
   </tr>
 </table>
 
-<p style="text-align: center;">
-Figure 5
+<p style="text-align: left;">
+Figure 2. _Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session with the app._
+
 </p>
