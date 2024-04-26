@@ -1,10 +1,10 @@
-### 1. Overview
+## 1. Overview
 The Spacewalk binary file format (.swb) is an extensible format for the visualization of 3D genomic data with the 
 [Spacewalk visualization tool](https://github.com/igvteam/spacewalk?tab=readme-ov-file#readme). The file stores spatial data associated with genomic regions from one or more 
 experiments or ensembles. Each experiment has spatial data for multiple traces. Optionally, other attributes/data can be 
 stored in the file. Typical datasets include super-resolution chromatin tracing data and genomic simulation data. 
 
-### 2. File Structure and Organization
+## 2. File Structure and Organization
 The Spacewalk binary file format is based on the Hierarchical Data Format [HDF5](https://www.hdfgroup.org/solutions/hdf5). Key HDF5 concepts used in the .swb format are:
 - **Group**: The HDF5 analog to a directory or folder of a file system.
 - **Dataset**: An M by N array that stores a particular chunk data in the file.
@@ -38,7 +38,7 @@ The format allows other key/value pairs to be present in the header, but the Spa
 
 The ensemble group is parent to two child groups named `genomic_position` and `spatial_position`.  
 
-#### Genomic Position  
+### Genomic Position  
 The `genomic_position` group stores information about the genomic regions. It contains a single dataset named `regions`
 which is a two-dimensional array. Each row is a genomic region or extent and has three elements: 
 * chromosome name (string), 
@@ -49,7 +49,7 @@ The regions must be sorted by genomic region start. Here is an example `regions`
 
 ![Regions Dataset](img/regions.jpg)
 
-#### Spatial Position 
+### Spatial Position 
 The `spatial_position` group contains XYZ datasets associated with the genomic regions in the `regions` dataset. 
 Depending on the type of experiment a .swb file is derived from, each genomic region in a `regions` dataset will have either 
 a single XYZ point associated with it or a cluster of XYZ points associated with it. The `pointtype` attribute 
