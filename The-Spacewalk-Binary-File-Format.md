@@ -31,7 +31,7 @@ metadata
 The format allows other key/value pairs to be present in the header, but the Spacewalk application will ignore them.  
 
 2) Each **ensemble group** contains the data for a single experiment or ensemble. The group names can be any string but must 
-not be named `header`. In the schematic above, they are named `e_0`, `e_1`, etc. Each group has an optional attribute:
+not be named "header". In the schematic above, they are named `e_0`, `e_1`, etc. Each group has an optional attribute:
 
 | Key  | Value                           |
 |------|---------------------------------|
@@ -67,7 +67,7 @@ The following schematic illustrates the association between the second row of th
 ![Genomic Extent - XYZ Association - Single Point ](img/region-xyz-single-point.jpg)
 
 The following shows an example file format diagram on the left and a screenshot of a Spacewalk ball-and-stick rendering of a 
-**SINGLE_POINT** file on the right.
+**SINGLE_POINT** file on the right. Each ball represents the point for a region; the balls are connected by sticks to indicate the order of the regions.
 
 <table>
   <tr>
@@ -95,7 +95,7 @@ The following schematic illustrates the association between row 3 of the `region
 ![Genomic Extent - XYZ Association - Multi Point ](img/region-xyz-multi-point.jpg)
 
 The following figure shows an example file format diagram on the left and a screenshot of a Spacewalk point-cloud rendering of a 
-multi point file on the right. Each cluster of color XYZ points corresponds to a different genomic region.
+multi point file on the right. Each colored cluster of XYZ points corresponds to a different genomic region.
 
 <table>
   <tr>
