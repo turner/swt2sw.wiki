@@ -30,8 +30,7 @@ metadata
 
 The format allows other key/value pairs to be present in the header, but the Spacewalk application will ignore them.  
 
-2) Each **ensemble group** contains the data for a single experiment or ensemble. The group names can be any string but must 
-not be named "header". In the schematic above, they are named `e_0`, `e_1`, etc. Each group has an optional attribute:
+2) Each **ensemble group** contains the data for a single experiment or ensemble. The groups must have unique names, but they can be any string except "header". In the schematic above, they are named `e_0`, `e_1`, etc. Each group has an optional attribute:
 
 | Key  | Value                           |
 |------|---------------------------------|
