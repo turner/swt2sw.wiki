@@ -66,7 +66,7 @@ The following schematic illustrates the association between the second row of th
 
 ![Genomic Extent - XYZ Association - Single Point ](img/region-xyz-single-point.jpg)
 
-The following shows an example file format diagram on the left and a screenshot of a Spacewalk ball-and-stick rendering of a 
+The following figure shows an example file format diagram on the left and a screenshot of a Spacewalk ball-and-stick rendering of a 
 **SINGLE_POINT** file on the right. Each ball represents the point for a region; the balls are connected by sticks to indicate the order of the regions.
 
 <table>
