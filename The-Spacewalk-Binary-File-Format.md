@@ -40,7 +40,7 @@ The ensemble group is parent to two child groups named `genomic_position` and `s
 
 ### Genomic Position  
 The `genomic_position` group stores information about the genomic regions. It contains a single dataset named `regions`
-which is a two-dimensional array. Each row is a genomic region or extent and has three elements: 
+which is a two-dimensional array. Each row is a genomic region and has three elements: 
 * chromosome name (string), 
 * genomic region start (integer representing genomic coordinates in bp), and 
 * genomic region end (integer representing genomic coordinates bp). 
