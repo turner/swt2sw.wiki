@@ -79,7 +79,7 @@ _Click the file format diagram for a larger view. Click the Spacewalk rendering 
 with the app._
 
 
-#### Multi-Point
+#### Multi Point
 
 For a  **MULTI_POINT** file, the `spatial_position` group contains multiple XYZ datasets per trace. The traces are 
 represented as groups named **t** followed by an underscore (**_**) followed by an integer number that indicates the 
