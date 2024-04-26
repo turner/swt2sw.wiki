@@ -6,7 +6,7 @@ stored in the file. Typical datasets include super-resolution chromatin tracing 
 
 ### 2. File Structure and Organization
 The Spacewalk binary file format is based on the Hierarchical Data Format [HDF5](https://www.hdfgroup.org/solutions/hdf5). Key HDF5 concepts used in the .swb format are:
-- **Group**: The HDF5 analog to a directory of a file system (or folder of a graphical user interface).
+- **Group**: The HDF5 analog to a directory or folder of a file system.
 - **Dataset**: An M by N array that stores a particular chunk data in the file.
 - **Attributes**: A property of groups and datasets that enables optional storage of associated metadata as key/value pairs.
 
@@ -22,7 +22,7 @@ Figure 1
 
 At the top level of the hierarchy are (1) a header group that contains global metadata for the file, 
 and (2) one or more groups that contain the data for one or more ensembles or experiments.
-1) The header group must be named `header`. It's attribute property must have the following key value pairs of required 
+1) The **header group** must be named `header`. Its attribute property must have the following key value pairs of required 
 metadata
 
 | Key       | Value                           |
@@ -33,7 +33,7 @@ metadata
 
 The format allows other key/value pairs to be present in the header, but the Spacewalk application will ignore them.  
 
-2) Each ensemble group contains the data for a single experiment or ensemble. The group names can be any string but must 
+2) Each **ensemble group** contains the data for a single experiment or ensemble. The group names can be any string but must 
 not be named `header`. In Figure 1, they are named `e_0`, `e_1`, etc. Each group has an optional attribute:
 
 | Key  | Value                           |
@@ -44,25 +44,28 @@ The ensemble group is parent to two child groups named `genomic_position` and `s
 
 #### Genomic Position  
 The `genomic_position` group stores information about the genomic regions. It contains a single dataset named `regions`
-which is a two-dimensional array. Each row is a genomic region or extent and has three elements: chromosome name, genomic region
-start ( genomic coordinates bp), and genomic region end ( genomic coordinates bp). The regions must be sorted by region 
-start. Here is an example `regions` dataset:
+which is a two-dimensional array. Each row is a genomic region or extent and has three elements: 
+* chromosome name (string), 
+* genomic region start (integer representing genomic coordinates in bp), and 
+* genomic region end (integer representing genomic coordinates bp). 
+
+The regions must be sorted by genomic region start. Here is an example `regions` dataset:
 
 ![Regions Dataset](img/regions.jpg)
 
 #### Spatial Position 
 The `spatial_position` group contains XYZ datasets associated with the genomic regions in the `regions` dataset. 
 Depending on the type of experiment a .swb file is derived from, each genomic region in a `regions` dataset will have either 
-a single xyz location associated with it or a cluster of xyz locations associated with it. The `pointtype` attribute 
+a single XYZ point associated with it or a cluster of XYZ points associated with it. The `pointtype` attribute 
 in the `header` group specifies "SINGLE_POINT" or "MULTI_POINT" accordingly.
 
 #### Single Point
 For a "SINGLE_POINT" file, the `spatial_position` group contains one XYZ dataset per trace. 
 The datasets are named **t** followed by an underscore (**_**) followed by an integer number that indicates the trace 
 number. The first trace dataset is named `t_0` and subsequent traces are `t_1`, `t_2`, etc. Each dataset establishes 
-a one-to-one correspondence between one genomic region and one XYZ location. 
+a one-to-one correspondence between one genomic region and one XYZ point. The number of points must be the same as the number of regions.
 
-Figure 2 illustrations the association between the second row of the `regions` dataset and the second row of each single-point xyz trace dataset:
+Figure 2 illustrations the association between the second row of the `regions` dataset and the second row of each single-point XYZ trace dataset:
 
 ![Genomic Extent - XYZ Association - Single Point ](img/region-xyz-single-point.jpg)
 
@@ -92,13 +95,12 @@ Figure 3
 For a  **MULTI_POINT** file, the `spatial_position` group contains multiple XYZ datasets per trace. The traces are 
 represented as groups named **t** followed by an underscore (**_**) followed by an integer number that indicates the 
 trace number. The first trace group is named `t_0` and subsequent traces are `t_1`, `t_2`, etc. Each trace group 
-contains a collection of datasets. Each dataset contains a cluster of XYZ locations associated with a single genomic 
+contains a collection of datasets where each dataset contains a cluster of XYZ locations associated with a single genomic 
 region in the `regions` dataset. The dataset name associates the cluster with the corresponding genomic region. 
 The dataset `r_0` contains the cluster of points for the region in the row 0 of the regions dataset, `r_1` contains 
-the cluster of points for the region in the row 1, etc.  
+the cluster of points for the region in the row 1, etc. Note that it is not required to specify a point cluster dataset for every region in the `regions` dataset.
 
-Figure 4 illustrations the association between row 3 of the regions table and the xyz dataset named `r_3` containing 
-a cluster of associated xyz locations The xyz dataset of one of a collection of xyz datasets with the trace group `t_1`:
+Figure 4 illustrates the association between row 3 of the `regions` dataset and the XYZ dataset of points named `r_3` in the trace group `t_1`. Note that in this example, trace 1 does not have any points that correspond to region 2.
 
 ![Genomic Extent - XYZ Association - Multi Point ](img/region-xyz-multi-point.jpg)
 
@@ -107,7 +109,7 @@ Figure 4
 </p>
 
 Figure 5 shows an example file format diagram on the left and a screenshot of a Spacewalk point-cloud rendering of a 
-multi point file on the right. Each cluster of color xyz points corresponds to a different genomic region.
+multi point file on the right. Each cluster of color XYZ points corresponds to a different genomic region.
 
 _Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session with the app._
 
