@@ -78,6 +78,8 @@ The following schematic illustrates the association between the row 1 of the `re
 
 ![Genomic Extent - XYZ Association - Single Point ](img/region-xyz-single-point.jpg)
 
+An example single_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fsw2swb%2Fblob%2F90905f4026458169e40dbe315e0b17b47f9a23fd%2Fball-and-stick.swb)
+
 #### Multi Point
 
 For a  **MULTI_POINT** file, the `spatial_position` group contains multiple XYZ datasets per trace. The traces are 
@@ -103,3 +105,5 @@ _Click the file format diagram for a larger view. Click the Spacewalk rendering 
 The following schematic illustrates the association between row 3 of the `regions` dataset and the XYZ dataset of points named `r_3` in the trace group `t_1`. Note that in this example, trace 1 does not have any points that correspond to region 2.
 
 ![Genomic Extent - XYZ Association - Multi Point ](img/region-xyz-multi-point.jpg)
+
+An example multi_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fsw2swb%2Fblob%2F90905f4026458169e40dbe315e0b17b47f9a23fd%2Fpointcloud-missing-genomic-regions.swb)
