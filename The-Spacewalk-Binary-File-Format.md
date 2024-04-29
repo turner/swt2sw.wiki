@@ -78,7 +78,7 @@ The following schematic illustrates the association between the row 1 of the `re
 
 ![Genomic Extent - XYZ Association - Single Point ](img/region-xyz-single-point.jpg)
 
-An example single_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fsw2swb%2Fblob%2F90905f4026458169e40dbe315e0b17b47f9a23fd%2Fball-and-stick.swb)
+An example single_point file loaded into the HDF5 file viewer: [myHDF5](https://github.com/turner/sw2swb/blob/f091d7d1970551c30fd2d7e0e988887711669a70/ball-and-stick.swb)
 
 #### Multi Point
 
