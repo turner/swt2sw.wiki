@@ -106,4 +106,4 @@ The following schematic illustrates the association between row 3 of the `region
 
 ![Genomic Extent - XYZ Association - Multi Point ](img/region-xyz-multi-point.jpg)
 
-An example multi_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fsw2swb%2Fblob%2F90905f4026458169e40dbe315e0b17b47f9a23fd%2Fpointcloud-missing-genomic-regions.swb)
+An example multi_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fsw2swb%2Fblob%2Ff091d7d1970551c30fd2d7e0e988887711669a70%2Fpointcloud-missing-genomic-regions.swb)
