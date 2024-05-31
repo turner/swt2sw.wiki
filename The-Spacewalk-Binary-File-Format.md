@@ -82,16 +82,18 @@ An example single_point file loaded into the HDF5 file viewer: [myHDF5](https://
 
 #### Multi Point
 
-For a  **MULTI_POINT** file, the `spatial_position` group contains multiple XYZ datasets per trace. The traces are 
-represented as groups named **t** followed by an underscore (**_**) followed by an integer number that indicates the 
-trace number. The first trace group is named `t_0` and subsequent traces are `t_1`, `t_2`, etc. Each trace group 
-contains a collection of datasets where each dataset contains a cluster of XYZ locations associated with a single genomic 
-region in the `regions` dataset. The dataset name associates the cluster with the corresponding genomic region. 
-The dataset `r_0` contains the cluster of points for the region in the row 0 of the regions dataset, `r_1` contains 
-the cluster of points for the region in the row 1, etc. Note that it is not required to specify a point cluster dataset for every region in the `regions` dataset.
+For a  **MULTI_POINT** file the `spatial_position` group contains traces that are represented as groups named **t** followed by an underscore (**_**) 
+followed by an integer number that indicates the trace number. The first trace group is named `t_0` and subsequent traces are `t_1`, `t_2`, etc. 
+Each trace group contains a single dataset, each row of this dataset is a 4-tuple with the following layout:
 
-The following figure shows an example file format diagram on the left and a screenshot of a Spacewalk point-cloud rendering of a 
-multi point file on the right. Each colored cluster of XYZ points corresponds to a different genomic region.
+**region_index x y z**
+
+The `region_index` is an index into the `regions` dataset. 
+
+The dataset contains all region indices and associated xyz clusters
+for the trace. The following figure shows an example file format diagram on the left and a screenshot of a Spacewalk point-cloud rendering of a 
+multi-point file on the right. Each colored cluster of XYZ points corresponds to a different genomic region. Notice the difference
+between the region indices between the traces. This is to indicate that there is no requirement that all traces have all region ids.
 
 _Click the file format diagram for a larger view. Click the Spacewalk rendering screenshot for a live, interactive session with the app._
 
@@ -101,9 +103,5 @@ _Click the file format diagram for a larger view. Click the Spacewalk rendering 
     <td><a href="https://tinyurl.com/29nce5ds" target="_blank"><img src="img/pointcloud-rendering-thumbnail.jpg" alt="Ball & Stick Rendering" style="width:auto;"/></a></td>
   </tr>
 </table>
-
-The following schematic illustrates the association between row 3 of the `regions` dataset and the XYZ dataset of points named `r_3` in the trace group `t_1`. Note that in this example, trace 1 does not have any points that correspond to region 2.
-
-![Genomic Extent - XYZ Association - Multi Point ](img/region-xyz-multi-point.jpg)
 
 An example multi_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fsw2swb%2Fblob%2Ff091d7d1970551c30fd2d7e0e988887711669a70%2Fpointcloud-missing-genomic-regions.swb)
