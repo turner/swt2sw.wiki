@@ -1,5 +1,3 @@
-Spacewalk Text Format
-
 1st line \-- \#\#format directive followed by whitespace-delimited pairs of key-value properties
 
 * Format specifier (required)  
