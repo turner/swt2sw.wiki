@@ -78,7 +78,7 @@ The following schematic illustrates the association between the row 1 of the `re
 
 ![Genomic Extent - XYZ Association - Single Point ](img/region-xyz-single-point.jpg)
 
-An example single_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fsw2swb%2Fblob%2Ff091d7d1970551c30fd2d7e0e988887711669a70%2Fball-and-stick.sw)
+An example single_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fswt2sw%2Fblob%2Fmain%2Fball-and-stick.sw)
 
 #### Multi Point
 
@@ -104,4 +104,4 @@ _Click the file format diagram for a larger view. Click the Spacewalk rendering 
   </tr>
 </table>
 
-An example multi_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fsw2swb%2Fblob%2Ff091d7d1970551c30fd2d7e0e988887711669a70%2Fpointcloud-missing-genomic-regions.sw)
+An example multi_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fswt2sw%2Fblob%2Fmain%2Fpointcloud-missing-genomic-regions.sw)
