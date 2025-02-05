@@ -1,19 +1,19 @@
 ## 1. Overview
-The Spacewalk binary file format (.swb) is an extensible format for the visualization of 3D genomic data with the 
+The Spacewalk binary file format (.sw) is an extensible format for the visualization of 3D genomic data with the 
 [Spacewalk visualization tool](https://github.com/igvteam/spacewalk?tab=readme-ov-file#readme). The file stores spatial data associated with genomic regions from one or more 
 experiments or ensembles. Each experiment has spatial data for multiple traces. Optionally, other attributes/data can be 
 stored in the file. Typical datasets include super-resolution chromatin tracing data and genomic simulation data. 
 
 ## 2. File Structure and Organization
-The Spacewalk binary file format is based on the Hierarchical Data Format [HDF5](https://www.hdfgroup.org/solutions/hdf5). Key HDF5 concepts used in the .swb format are:
+The Spacewalk binary file format is based on the Hierarchical Data Format [HDF5](https://www.hdfgroup.org/solutions/hdf5). Key HDF5 concepts used in the .sw format are:
 - **Group**: The HDF5 analog to a directory or folder of a file system.
 - **Dataset**: An M by N array that stores a particular chunk data in the file.
 - **Attributes**: A property of groups and datasets that enables optional storage of associated metadata as key/value pairs.
 
-Note that since the .swb format is a valid HDF5 file, the contents of a file can be examined by any general HDF5 viewer, 
+Note that since the .sw format is a valid HDF5 file, the contents of a file can be examined by any general HDF5 viewer, 
 such as [myHDF5](https://myhdf5.hdfgroup.org/).
 
-The following schematic shows the groups that make up the .swb file format.
+The following schematic shows the groups that make up the .sw file format.
 
 ![All Groups](img/groups.jpg)  
 
@@ -24,7 +24,7 @@ metadata
 
 | Key       | Value                           |
 |-----------|---------------------------------|
-| format    | "swb"                           |
+| format    | "sw"                           |
 | genome    | A valid genimd id. e.g., "hg19" |
 | pointtype | "SINGLE_POINT" or "MULTI_POINT" |
 
@@ -51,7 +51,7 @@ The regions must be sorted by genomic region start. Here is an example `regions`
 
 ### Spatial Position 
 The `spatial_position` group contains XYZ datasets associated with the genomic regions in the `regions` dataset. 
-Depending on the type of experiment a .swb file is derived from, each genomic region in a `regions` dataset will have either 
+Depending on the type of experiment a .sw file is derived from, each genomic region in a `regions` dataset will have either 
 a single XYZ point associated with it or a cluster of XYZ points associated with it. The `pointtype` attribute 
 in the `header` group specifies "SINGLE_POINT" or "MULTI_POINT" accordingly.
 
@@ -78,7 +78,7 @@ The following schematic illustrates the association between the row 1 of the `re
 
 ![Genomic Extent - XYZ Association - Single Point ](img/region-xyz-single-point.jpg)
 
-An example single_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fsw2swb%2Fblob%2Ff091d7d1970551c30fd2d7e0e988887711669a70%2Fball-and-stick.swb)
+An example single_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fsw2swb%2Fblob%2Ff091d7d1970551c30fd2d7e0e988887711669a70%2Fball-and-stick.sw)
 
 #### Multi Point
 
@@ -104,4 +104,4 @@ _Click the file format diagram for a larger view. Click the Spacewalk rendering 
   </tr>
 </table>
 
-An example multi_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fsw2swb%2Fblob%2Ff091d7d1970551c30fd2d7e0e988887711669a70%2Fpointcloud-missing-genomic-regions.swb)
+An example multi_point file loaded into the HDF5 file viewer: [myHDF5](https://myhdf5.hdfgroup.org/view?url=https%3A%2F%2Fgithub.com%2Fturner%2Fsw2swb%2Fblob%2Ff091d7d1970551c30fd2d7e0e988887711669a70%2Fpointcloud-missing-genomic-regions.sw)
