@@ -1,6 +1,6 @@
 # sw2swb
 
-A tool to convert legacy Spacewalk text-based files (.swt) to Spacewalk binary files (.sw). Spacewalk binary files are based on the Hierarchical Data Format (HDF5).
+A tool to convert legacy Spacewalk text-based files (`.swt`) to Spacewalk binary files (`.sw`). Spacewalk binary files are based on the Hierarchical Data Format (HDF5).
 
 ## Installation
 
@@ -12,15 +12,13 @@ pip install git+https://github.com/turner/swt2sw.git
 
 ## Command Line Usage
 
-Convert a ball & stick file in legacy text-based (.swt) format to a binary (.sw) format. The use of -single-point indicates the data has a single 
-xyz location for a single genomic extent
+Convert a ball & stick file in legacy text-based (`.swt`) format to a binary (`.sw`) format. The use of `-single-point` indicates the data has a single xyz location for a single genomic extent
 
 ```commandline
 swt2sw -f ball-and-stick.swt -n ball-and-stick -single-point
 ```
 
-Convert a pointcloud file in legacy text-based (.swt) format to a binary (.sw) format. The use of -multi-point indicates the data has multiple 
-xyz location for a single genomic extent
+Convert a pointcloud file in legacy text-based (`.swt`) format to a binary (`.sw`) format. The use of `-multi-point` indicates the data has multiple xyz location for a single genomic extent
 
 ```commandline
 swt2sw -f pointcloud.sw -n pointcloud -multi-point
