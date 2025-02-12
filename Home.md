@@ -1,4 +1,4 @@
-# sw2swb
+# swt2sw
 
 A tool to convert legacy Spacewalk text-based files (`.swt`) to Spacewalk binary files (`.sw`). Spacewalk binary files are based on the Hierarchical Data Format (HDF5).
 
